@@ -1,18 +1,50 @@
-# 💫 About Me:
-🔭 I’m currently working on: Building scalable web applications and improving my development skills  <br>👯 I’m looking to collaborate on: Open-source projects and innovative tech ideas  <br>🤝 I’m looking for help with: Advanced backend development and system design  <br>🌱 I’m currently learning: Data Structures & Algorithms and modern frameworks  <br>💬 Ask me about: Web development, JavaScript, and problem-solving  <br>⚡ Fun fact: I love turning ideas into real-world applications 🚀
+<h1 align="center">Hi, I'm Shantanu Rathod 👋</h1>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/shanttanuu_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shantanurathod1372@gmail.com) 
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=shanttanuu&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=shanttanuu&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=shanttanuu&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <strong>AI & Data Science Undergraduate @ WCEM, Nagpur</strong><br>
+  Python · Java · C++ · Web Development<br>
+  📍 Nagpur, India &nbsp;|&nbsp; Open to Paid Internships
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=shanttanuu&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
+
+I'm an AI & Data Science undergraduate at WCEM Nagpur, building my foundation in programming and web development. I enjoy learning by building practical projects and improving a little every day.
+
+- 🎓 Studying Artificial Intelligence & Data Science
+- 🌱 Currently learning Data Structures & Algorithms
+- 💼 Open to paid internship opportunities
+- 🎯 Focused on clean code, problem-solving, and consistent growth
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
+
+## Projects
+
+### [HungerBridge](https://github.com/shanttanuu/HungerBridge)
+A platform connecting restaurants, NGOs, and volunteers to reduce food waste and deliver surplus food to those in need.
+
+### [CODSOFT](https://github.com/shanttanuu/CODSOFT)
+Projects built during my CodSoft internship, applying Python and web development fundamentals.
+
+## Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shantanu-rathod-17a362418/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/shanttanuu_">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+<p align="center"><em>Thanks for visiting my profile!</em></p>
