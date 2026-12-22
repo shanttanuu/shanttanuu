@@ -31,10 +31,10 @@ I'm an AI & Data Science undergraduate at WCEM Nagpur, building my foundation in
 ## Projects
 
 ### [HungerBridge](https://github.com/shanttanuu/HungerBridge)
-A platform connecting restaurants, NGOs, and volunteers to reduce food waste and deliver surplus food to those in need.
+An early-stage hackathon concept for connecting restaurants, NGOs, and volunteers to reduce food waste and deliver surplus food to those in need. This is a concept in development, not a live platform.
 
 ### [CODSOFT](https://github.com/shanttanuu/CODSOFT)
-Projects built during my CodSoft internship, applying Python and web development fundamentals.
+Projects built during my CodSoft internship (Jun-Jul 2026), applying HTML/CSS and web development fundamentals.
 
 ## Connect
 
